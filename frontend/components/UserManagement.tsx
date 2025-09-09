@@ -36,12 +36,7 @@ export default function UserManagement() {
     switch (role.toLowerCase()) {
       case 'admin':
         return 'bg-red-100 text-red-800';
-      case 'manager':
-        return 'bg-blue-100 text-blue-800';
-      case 'member':
-        return 'bg-green-100 text-green-800';
-      default:
-        return 'bg-gray-100 text-gray-800';
+
     }
   };
 
@@ -63,13 +58,7 @@ export default function UserManagement() {
   const getRoleDescription = (role: string) => {
     switch (role.toLowerCase()) {
       case 'admin':
-        return 'Full access to all features and data';
-      case 'manager':
-        return 'Can view restaurants, create orders, checkout, and cancel orders';
-      case 'member':
-        return 'Can only view restaurants and create orders';
-      default:
-        return 'Unknown role';
+        return 'Full access to all features and data'
     }
   };
 
